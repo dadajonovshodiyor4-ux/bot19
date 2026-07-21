@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1",
+    "title": "Yulduzlararo",
+    "originalTitle": "Interstellar",
+    "year": 2014,
+    "rating": 8.7,
+    "genres": [
+      "Fantastika",
+      "Sarguzasht",
+      "Drama"
+    ],
+    "duration": "2soat 49daqiqa",
+    "description": "Insoniyat kelajagi xavf ostida qolgan bir vaqtda, bir guruh tadqiqotchilar kosmik kemada yangi yashash sayyorasini topish maqsadida qora tuynuk orqali sayohatga otlanishadi.",
+    "posterUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600",
+    "videoUrl": "https://t.me/kino_uz_channel/101",
+    "views": 0,
+    "addedAt": "2026-07-10T12:00:00.000Z",
+    "language": "O'zbek tilida (Tarjima)",
+    "quality": "FHD 1080p"
+  },
+  {
+    "id": "2",
+    "title": "Gladiator II",
+    "originalTitle": "Gladiator II",
+    "year": 2024,
+    "rating": 7.3,
+    "genres": [
+      "Jangari",
+      "Tarixiy",
+      "Drama"
+    ],
+    "duration": "2soat 30daqiqa",
+    "description": "Buyuk gladiator Maksimusning o'limidan yillar o'tib, uning o'g'li Lyusiy imperiyaning zolim hukmdorlariga qarshi Rim Kolizeyida o'z sha'ni va Rim kelajagi uchun jangga kiradi.",
+    "posterUrl": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?q=80&w=600",
+    "videoUrl": "https://t.me/kino_uz_channel/102",
+    "views": 0,
+    "addedAt": "2026-07-12T15:30:00.000Z",
+    "language": "O'zbek tilida (Tarjima)",
+    "quality": "FHD 1080p"
+  },
+  {
+    "id": "3",
+    "title": "Avatar: Suv Yo'li",
+    "originalTitle": "Avatar: The Way of Water",
+    "year": 2022,
+    "rating": 7.6,
+    "genres": [
+      "Fantastika",
+      "Sarguzasht",
+      "Jangari"
+    ],
+    "duration": "3soat 12daqiqa",
+    "description": "Salli oilasi Pandora sayyorasida tinch yashashga urinadi, biroq qadimgi dushman qaytib kelgach, ular okean bo'yida yashovchi Metkayina qabilasidan panoh topishga va suv osti olamida kurashishga majbur bo'lishadi.",
+    "posterUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=600",
+    "videoUrl": "https://t.me/kino_uz_channel/103",
+    "views": 0,
+    "addedAt": "2026-07-13T09:15:00.000Z",
+    "language": "O'zbek tilida (Tarjima)",
+    "quality": "UHD 4K"
+  },
+  {
+    "id": "4",
+    "title": "Muqaddima",
+    "originalTitle": "Inception",
+    "year": 2010,
+    "rating": 8.8,
+    "genres": [
+      "Fantastika",
+      "Triller",
+      "Detektiv"
+    ],
+    "duration": "2soat 28daqiqa",
+    "description": "Tushlar olamidan eng qimmatbaho sirlarni o'g'irlash bilan shug'ullanadigan professional o'g'ri Kobbga g'ayrioddiy vazifa topshiriladi: inson ongiga yangi g'oyani joylashtirish (shakllantirish).",
+    "posterUrl": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600",
+    "videoUrl": "https://t.me/kino_uz_channel/104",
+    "views": 0,
+    "addedAt": "2026-07-14T11:45:00.000Z",
+    "language": "O'zbek tilida (Tarjima)",
+    "quality": "FHD 1080p"
+  },
+  {
+    "id": "5",
+    "title": "Sherlok Xolms",
+    "originalTitle": "Sherlock Holmes",
+    "year": 2009,
+    "rating": 7.6,
+    "genres": [
+      "Detektiv",
+      "Komediya",
+      "Sarguzasht"
+    ],
+    "duration": "2soat 08daqiqa",
+    "description": "Afsonaviy detektiv Sherlok Xolms va uning sodiq do'sti doktor Uotson butun Angliya xavfsizligiga tahdid solayotgan qora sehrgar va fitnachi Lord Blekvudni fosh qilish uchun aql bovar qilmas tergov boshlashadi.",
+    "posterUrl": "https://images.unsplash.com/photo-1509248961158-e54f6934749c?q=80&w=600",
+    "videoUrl": "https://t.me/kino_uz_channel/105",
+    "views": 0,
+    "addedAt": "2026-07-15T08:20:00.000Z",
+    "language": "O'zbek tilida (Tarjima)",
+    "quality": "FHD 1080p"
+  }
+]
